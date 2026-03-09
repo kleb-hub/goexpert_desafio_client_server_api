@@ -38,7 +38,6 @@ Este projeto possui dois programas interligados (**client.go** e **server.go**),
     - Criação do arquivo **cotacao.txt** na pasta **client** (indicando que o arquivo com o retorno da cotação foi gravado com sucesso)
     - Logs de sucesso no console do terminal onde está rodando o programa **client.go**, indicando que a requisição foi bem sucedida:
         - "A cotação atual do dólar é de: 5.2452"
-        - "Processando tratamento API..."
         - "Arquivo criado com sucesso"
 
 - Caso ocorram erros de tempo de limite excedido, tanto no **server.go** como no **client.go**, mensagens de log indicativas serão exibidas no terminal de cada execução, como por exemplo:
